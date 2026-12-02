@@ -1,0 +1,11 @@
+{
+  "item.demonblades.water_blade": "ดาบสายน้ำ",
+  "item.demonblades.flame_blade": "ดาบเพลิงคลั่ง",
+  "item.demonblades.thunder_blade": "ดาบสายฟ้า",
+  "item.demonblades.wind_blade": "ดาบพายุ",
+  "tooltip.demonblades.water": "คลิกขวา: พุ่งฟันดุจสายน้ำ + ต้านทานความเสียหาย",
+  "tooltip.demonblades.flame": "คลิกขวา: คลื่นเพลิงรอบตัว",
+  "tooltip.demonblades.thunder": "คลิกขวา: พุ่งด้วยสายฟ้า ฟ้าผ่าศัตรูที่โดนฟัน",
+  "tooltip.demonblades.wind": "คลิกขวา: พายุผลักศัตรู + ความเร็ว III",
+  "tooltip.demonblades.bane": "ฟันอันเดดโดน: เรืองแสง อ่อนแรง เชื่องช้า ติดไฟ"
+}

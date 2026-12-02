@@ -1,0 +1,11 @@
+{
+  "item.demonblades.water_blade": "Blade of Flowing Water",
+  "item.demonblades.flame_blade": "Blade of Blazing Flame",
+  "item.demonblades.thunder_blade": "Blade of Thunder",
+  "item.demonblades.wind_blade": "Blade of Wind",
+  "tooltip.demonblades.water": "Right-click: flowing dash slash + Resistance",
+  "tooltip.demonblades.flame": "Right-click: burning shockwave around you",
+  "tooltip.demonblades.thunder": "Right-click: lightning dash, bolts strike enemies",
+  "tooltip.demonblades.wind": "Right-click: knockback storm + Speed III",
+  "tooltip.demonblades.bane": "Hits on undead: Glowing, Weakness, Slowness, Burning"
+}

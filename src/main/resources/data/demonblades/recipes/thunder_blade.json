@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["X", "I", "S"],
+  "key": {
+    "X": { "item": "minecraft:lightning_rod" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": { "item": "demonblades:thunder_blade" }
+}
